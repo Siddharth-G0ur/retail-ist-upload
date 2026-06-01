@@ -1,0 +1,80 @@
+.pageContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
+
+.pageHeading {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.sampleDownloadBtn {
+  display: flex;
+  align-items: center;
+}
+
+.pageScrollContent {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.uploadCard {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.uploadSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.submitDiv {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.historySection {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.historyTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+.tableStateError {
+  color: #d32f2f;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  padding: 8px 0;
+}

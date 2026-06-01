@@ -1,0 +1,60 @@
+.panel {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.uploader {
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  color: #555;
+  font-weight: 500;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fileName {
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.tableContainer {
+  max-height: 280px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.naState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 0;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: #bbb;
+  letter-spacing: 2px;
+}
